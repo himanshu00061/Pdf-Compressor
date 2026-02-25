@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PDF Compressor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main">
+    <div class="card">
+
+        <h1>PDF Compressor</h1>
+        <p class="subtitle">Reduce your PDF size quickly and easily</p>
+
+        <div class="upload-box">
+            <input type="file" id="pdfFile" accept="application/pdf">
+            <label for="pdfFile" class="upload-label">
+                📄 Click or Drag PDF here
+            </label>
+        </div>
+
+        <button class="compress-btn" onclick="uploadPDF()">
+            Compress PDF
+        </button>
+
+        <p id="status"></p>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
